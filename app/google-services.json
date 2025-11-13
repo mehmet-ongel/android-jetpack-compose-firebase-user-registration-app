@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "440246407983",
+    "firebase_url": "https://examplecompose-859e9-default-rtdb.firebaseio.com",
+    "project_id": "examplecompose-859e9",
+    "storage_bucket": "examplecompose-859e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:440246407983:android:0e9989a7c46fe3cb4607da",
+        "android_client_info": {
+          "package_name": "com.oakacademy.firebasewithcompose"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-QU9sHcrjEpyYZr85u-PPsJjRLj-UxbI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
